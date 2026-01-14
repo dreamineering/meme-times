@@ -1,0 +1,1 @@
+https://github.com/vercel-labs/coding-agent-template
